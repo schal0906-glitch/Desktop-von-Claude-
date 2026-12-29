@@ -1,0 +1,10 @@
+*.iml
+.gradle/
+.idea/
+.cxx/
+.externalNativeBuild/
+local.properties
+build/
+app/build/
+captures/
+.DS_Store
